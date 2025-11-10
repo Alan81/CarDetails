@@ -1,0 +1,2283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VladimirsDetails</title>
+    <link rel="shortcut icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!--
+        preload image
+    -->
+    <link rel="stylesheet" as="image" href="./assets/images/logo.png">
+    <link rel="stylesheet" as="image" href="./assets/images/hero-banner-1.jpg">
+    <link rel="stylesheet" as="image" href="./assets/images/hero-banner-2.jpg">
+    <link rel="stylesheet" as="image" href="./assets/images/hero-banner-3.jpg">
+</head>
+<body id="top">
+    
+    <header class="header">
+
+        <div class="header-top" data-header>
+            <div class="container">
+
+                <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+                    <span class="line line-1"></span>
+                    <span class="line line-2"></span>
+                    <span class="line line-3"></span>
+                </button>
+
+                <div class="input-wrapper">
+                    <input type="search" name="search" placeholder="Поиск по VIN/артикулу/запчасти" class="search-field">                        
+                    <button class="search-submit" aria-label="search">
+                        <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+                    </button>
+                </div>
+
+                <a href="#" class="logo">
+                    <h1>VladimirsDetails</h1>
+                </a>
+                
+                <div class="header-actions">
+
+                    <button class="header-action-btn" aria-label="user">
+                        <ion-icon name="person-outline" aria-hidden="true" aria-hidden="true"></ion-icon>
+                    </button>
+
+                    <button class="header-action-btn" aria-label="cart item">
+                        <data class="btn-text" value="0">0.00 ₽ </data>
+
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                    
+                        <span class="btn-badge">0</span>
+                    </button>
+
+
+
+                </div>
+
+                <div class="navbar">
+                    <ul class="navbar-list">
+
+                        <li>
+                            <a href="./index.html" class="navbar-link has-after">Главная</a>
+                        </li>
+
+                        <li>
+                            <a href="#shop" class="navbar-link has-after">Товары</a>
+                        </li>
+
+                        <li>
+                            <a href="#offer" class="navbar-link has-after">Для вас</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+
+    </header>
+
+    <!--
+        modile navbar
+    -->
+
+    <div class="sidebar">
+        <div class="mobile-navbar" data-navbar>
+
+            <div class="wrapper">
+                <a href="#" class="logo">
+                    <img src="./assets/images/logo.png" width="179" height="26" alt="Glowing">
+                </a>
+                <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+                    <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+                </button>
+            </div>
+
+            <ul class="navbar-list">
+
+                <li>
+                    <a href="#home" class="navbar-link" data-nav-link>Home</a>
+                </li>
+
+                <li>
+                    <a href="#collection" class="navbar-link" data-nav-link>Collection</a>
+                </li>
+
+                <li>
+                    <a href="#shop" class="navbar-link" data-nav-link>Shop</a>
+                </li>
+
+                <li>
+                    <a href="#offer" class="navbar-link" data-nav-link>Offer</a>
+                </li>
+
+                <li>
+                    <a href="#blog" class="navbar-link" data-nav-link>Blog</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+
+
+
+    <main>
+        <article>
+
+            <section class="section offer" id="offer" aria-label="offer" data-section>
+                <div class="container">
+                    
+
+                    <figure class="offer-banner">
+                        <img src="./assets/images/car_details/offer_002.jpg" width="305" height="408" loading="lazy" alt="offer products" class="w-100">
+                    
+                        <img src="./assets/images/car_details/offer_001.jpg" width="450" height="625" loading="lazy" alt="offer products" class="w-100">
+                    </figure>
+
+                    <div class="offer-content">
+
+                        <p class="offer-subtitle">
+                            <span class="span">Специальное предложение</span>
+
+                            <span class="badge" aria-label="20% off">-20%</span>
+                        </p>
+
+                        <h2 class="h2-large section-title">Сделайте покупку на нашем сайте и получите скидку в 20%</h2>
+
+                        <p class="section-text">
+                            Предложение действует до 31 мая
+                        </p>
+
+                        <div class="countdown">
+
+                            <span class="time" aria-label="days">15</span>
+                            <span class="time" aria-label="hours">21</span>
+                            <span class="time" aria-label="minutes">46</span>
+                            <span class="time" aria-label="seconds">08</span>
+
+                        </div>
+
+                        <a href="#shop" class="btn btn-primary">Перейти к товарам</a>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!--
+                shop
+            -->
+
+
+            <section class="section shop" id="shop" aria-label="shop" data-section>
+                <div class="container">
+                   
+                    <div class="title-wrapper">
+                        <h2 class="h2 section-title">Запчасти</h2>
+                    </div>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/001.jpg" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">8955.99₽</del>
+
+                                        <span class="span">7529.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Рычаг подвески</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/002.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">9829.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Сайлентблок рычага подвески</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/003.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">₽7529.99₽ </span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Опора шаровая нижняя L/R</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/004.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">₽9729.00₽ </span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Подвес глушителя</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/005.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">8978.00₽</del>
+
+                                        <span class="span">7845.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Втулка стабилизатора</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/006.jpg" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">10639.00₽</del>
+
+                                        <span class="span">8999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Ступица колеса</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/007.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">15 899.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Аккумулятор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/008.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">8999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Барабан тормозной</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/009.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">8999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Наконечник рулевой тяги</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/010.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">8999.99₽</del>
+
+                                        <span class="span">6899.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Катушка зажигания</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/011.jpg" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">9999.99₽</del>
+
+                                        <span class="span">8569.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Ролик натяжной приводного ремня</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/012.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">7999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Привод в сборе</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/013.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">9999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Шкив коленвала</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/014.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">5648.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Свеча зажигания 6BCR</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/015.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">11 599.99₽</del>
+
+                                        <span class="span">10 899.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Тормозные колодки</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                </div>
+            </section>
+
+
+            <section class="section shop" id="shop_S" aria-label="shop" data-section>
+                <div class="container">
+
+                    <div class="title-wrapper">
+                        <h2 class="h2 section-title">Комплектующие</h2>
+                    </div>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_001.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">15 899.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Аккумулятор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_002.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">5884.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Фильтр воздушный</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_003.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">8975.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Компрессор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_004.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">915.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Комплект прокладок двигателя</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_005.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">6049.79₽</del>
+
+                                        <span class="span">₽5472.00</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Щетка стеклоочистителя летняя 330мм</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                     <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_006.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">9000.00₽</del>
+
+                                        <span class="span">7944.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Набор Инструментов</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_007.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">2997.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Моторное Масло</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_008.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">5679.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Видео регистратор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_009.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">5679.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Домкрат</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/S_010.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">3954.00₽</del>
+
+                                        <span class="span">2913.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Зарядник для машины</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                </div>
+            </section>
+
+             <section class="section shop" id="shop_W"  aria-label="shop" data-section>
+                <div class="container">
+                   
+                    <div class="title-wrapper">
+                        <h2 class="h2 section-title">Акссесуары в машину</h2>
+                    </div>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_001.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">390.00₽</del>
+
+                                        <span class="span">290.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Уточка</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_002.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">8047.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Коврики "Домашняя Обстановка"</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_003.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">5999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Коврики</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_004.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">2999.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Чеход на руль</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_005.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">3900.00₽</del>
+
+                                        <span class="span">2459.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Дорожный набор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                    <ul class="has-scrollbar">
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_006.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">390.00₽</del>
+
+                                        <span class="span">290.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Ароматизатор</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_007.jpg" width="540" height="720" loading="lazy" alt="Bio-shroom Rejuvenating Serum" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">7589.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Канистра для бензина"</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_008.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">6999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Машинка для полировки кузова</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_009.jpg" width="540" height="720" loading="lazy" alt="Facial cleanser" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <span class="span">999.99₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Подушка для шеи</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+
+                        <li class="scrollbar-item">
+                            <div class="shop-card">
+
+                                <div class="card-banner img-holder" style="--width: 540; --height: 720;">
+                                    <img src="./assets/images/car_details/W_010.jpg" width="540" height="720" loading="lazy" alt="Coffee Bean Caffeine Eye Cream" class="img-cover img-shop">
+                                
+                                    <span class="badge" aria-label="20% off">-20%</span>
+
+                                    <div class="card-actions">
+
+                                        <button class="action-btn" aria-label="add to cart">
+                                            <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="add to whishlist">
+                                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+
+                                        <button class="action-btn" aria-label="compare">
+                                            <ion-icon name="repeat-outline" aria-hidden="true"></ion-icon>
+                                        </button>
+                                    </div>
+                                
+                                </div>
+
+                                <div class="card-content">
+
+                                    <div class="price">
+                                        <del class="del">3900.00₽</del>
+
+                                        <span class="span">2459.00₽</span>
+                                    </div>
+
+                                    <h3>
+                                        <a href="#" class="card-title">Щетка для снега</a>
+                                    </h3>
+
+                                    <div class="card-rating">
+
+                                        <div class="rating-wrapper" aria-label="5 start rating">
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                            <ion-icon name="star" aria-hidden="true"></ion-icon>
+                                        </div>
+
+                                        <p class="rating-text">5170 Отзывов</p>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        
+                    </ul>
+
+                </div>
+            </section>
+
+
+        </article>
+    </main>
+
+
+
+
+    <footer class="footer" data-section>
+        <div class="container">
+
+            <div class="footer-top">
+
+                <ul class="footer-list">
+
+                    <li>
+                        <p class="footer-list-title">Разработчик</p>
+                    </li>
+
+                    <li>
+                        <p class="footer-list-text bold">Владимир Папин</p>
+                    </li>
+
+                    <li>
+                        <p class="footer-list-text">VladimirsDetails@gmail.com</p>
+                    </li>
+
+                </ul>
+
+                <ul class="footer-list">
+
+                    <li>
+                        <p class="footer-list-title">Полезные ссылки</p>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Главная</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Каталог</a>
+                    </li>
+                    
+
+                </ul>
+
+                <ul class="footer-list">
+
+                    <li>
+                        <p class="footer-list-title">Информация</p>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Телеграмм:</a>
+                    </li>
+                    <li>
+                        <a href="#" class="footer-link">WhatUp:</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">Вк:</a>
+                    </li>
+
+
+                </ul>
+
+                <div class="footer-list">
+
+                    <p class="newsletter-title">Электронная почта</p>
+
+                    <p class="newsletter-text">
+                        Введите электронную почту, чтобы одним из первых узнавать о новом на сайте
+                    </p>
+
+                    <form action="" class="newslettre-form">
+                        <input type="email" name="email_address" placeholder="Введите адрес электронной почты" required class="email-field">
+                    
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <div class="wrapper">
+
+                    <p class="copyright">
+                        &copy; 2025 Владимир Папин
+                    </p>
+
+
+                </div>
+
+                <a href="#" class="logo">
+                    <img src="./assets/images/logo.png" width="179" height="26" loading="lazy" alt="Glowing">
+                </a>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!--
+        back to top
+    -->
+
+
+    <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+        <ion-icon name="arrow-up" aria-hidden="true"></ion-icon>
+    </a>
+
+    <script src="./assets/js/script.js" defer></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+
+
+
+</body>
+</html>
